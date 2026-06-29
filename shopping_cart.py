@@ -51,7 +51,7 @@ class ShoppingCart:
                 return
         print("Item not found in cart. Nothing modified.")
 
-    def get_num_items_in_cart(self):
+    def get_num_items(self):
         """Returns total quantity of all items."""
         return sum(item.item_quantity for item in self.cart_items)
 
